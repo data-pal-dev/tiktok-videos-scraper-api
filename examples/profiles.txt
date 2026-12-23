@@ -1,0 +1,23 @@
+# TikTok videos scraper demo list — 15 public profiles
+# One handle per line. @handles, profile URLs, comments and blank lines are OK.
+
+# Creators
+khaby.lame
+charlidamelio
+mrbeast
+selenagomez
+
+# Brands & commerce
+gymshark
+chipotle
+duolingo
+nike
+fentybeauty
+redbull
+netflix
+roblox
+
+# Media, science & public interest
+nasa
+natgeo
+nytimes
